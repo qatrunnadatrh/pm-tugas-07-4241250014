@@ -1,5 +1,5 @@
 # pm-tugas-07-4241250014
-Tugas Rutin 7: Planner Tugas Kuliah dengan State Management (Flutter + Provider) oleh Qatrunnada Athirah Herdiyanto (4241250014), kelas PSIK 24C.
+Tugas Rutin 7: Planner Tugas Kuliah dengan State Management (Flutter + Provider) oleh Qatrunnada Athirah Herdiyanto, NIM 4241250014, kelas PSIK 24C.
 
 Aplikasi pencatat tugas kuliah dengan tiga halaman yang berbagi state: daftar tugas, form tambah tugas, dan statistik.
 
