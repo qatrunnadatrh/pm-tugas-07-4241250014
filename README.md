@@ -49,8 +49,12 @@ Data tugas dipakai tiga tempat sekaligus: daftar, statistik, dan badge di naviga
 6. **Unit test:** 6 test logika `TugasModel` di `test/tugas_model_test.dart` (tanpa UI).
 
 ## Kendala & Solusi
-1. **Kendala:** <isi kendala nyata yang kamu alami>
-   **Solusi:** <solusinya>
+1. **Kendala:** Saat memeriksa isi folder `test` dengan `dir test`, file `tugas_model_test.dart` ternyata berukuran 0 byte. Kode test belum tertempel atau belum tersimpan, jadi `flutter test` tidak akan menemukan test apa pun.
+   **Solusi:** Saya menempelkan kode test ke file itu, menyimpannya dengan Ctrl+S, lalu mengecek ukurannya lagi dengan `dir test` sebelum menjalankan `flutter test`.
+2. **Kendala:** Saya sempat salah mengetik perintah `dir` menjadi `dip`, sehingga muncul pesan `'dip' is not recognized as an internal or external command`.
+   **Solusi:** Saya menyadari itu salah ketik, lalu mengulang dengan perintah yang benar, yaitu `dir test`.
+3. **Kendala:** Proyek hasil `flutter create` membawa `test/widget_test.dart` untuk aplikasi counter bawaan. File itu akan gagal begitu `main.dart` diganti dengan aplikasi planner.
+   **Solusi:** Saya menghapus file bawaan tersebut dan menggantinya dengan unit test `TugasModel` di `test/tugas_model_test.dart`.
 
 ## Pernyataan Penggunaan AI
 Saya menggunakan AI untuk membantu menyusun kode. Saya sudah menjalankan, menguji, dan memahami kode serta penjelasan tersebut.
